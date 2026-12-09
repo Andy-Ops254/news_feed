@@ -8,5 +8,5 @@ class Article(db.Model):
     title = db.Column(db.String(100), nullable=False)
     summary = db.Column(db.Text)
     link = db.Column (db.String, unique=True, nullable=False )
-    published_at = db.Column(db.DateTime, server_default=db.func.now())
+    published_at = db.Column(db.DateTime, nullable=True)
     created_at = db.Column(db.DateTime, server_default=db.func.now())
